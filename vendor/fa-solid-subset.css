@@ -1,0 +1,27 @@
+/* Slim Font Awesome 6.4.0 Free (solid) subset — icons used by this app. License: vendor/LICENSE-fontawesome.txt */
+@font-face{font-family:"FA Solid";font-style:normal;font-weight:900;font-display:swap;src:url(fonts/fa-solid-900.woff2) format("woff2")}
+.fas,.fa-solid{font-family:"FA Solid";font-weight:900;font-style:normal;font-variant:normal;line-height:1;display:inline-block;text-rendering:auto;-webkit-font-smoothing:antialiased}
+.fa-bullseye::before{content:"\f140"}
+.fa-chart-bar::before{content:"\f080"}
+.fa-chart-line::before{content:"\f201"}
+.fa-circle-check::before{content:"\f058"}
+.fa-check-circle::before{content:"\f058"}
+.fa-chevron-left::before{content:"\f053"}
+.fa-chevron-right::before{content:"\f054"}
+.fa-gear::before{content:"\f013"}
+.fa-cog::before{content:"\f013"}
+.fa-coins::before{content:"\f51e"}
+.fa-download::before{content:"\f019"}
+.fa-pen-to-square::before{content:"\f044"}
+.fa-edit::before{content:"\f044"}
+.fa-triangle-exclamation::before{content:"\f071"}
+.fa-exclamation-triangle::before{content:"\f071"}
+.fa-file-export::before{content:"\f56e"}
+.fa-circle-info::before{content:"\f05a"}
+.fa-info-circle::before{content:"\f05a"}
+.fa-circle-plus::before{content:"\f055"}
+.fa-plus-circle::before{content:"\f055"}
+.fa-xmark::before{content:"\f00d"}
+.fa-times::before{content:"\f00d"}
+.fa-trash::before{content:"\f1f8"}
+.fa-trophy::before{content:"\f091"}
