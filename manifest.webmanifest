@@ -1,0 +1,15 @@
+{
+  "name": "درآمد روزانه",
+  "short_name": "درآمد روزانه",
+  "description": "ثبت و گزارش درآمد روزانه با تقویم شمسی",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#607D8B",
+  "theme_color": "#607D8B",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
